@@ -1,0 +1,27 @@
+{
+ "esatti": {
+  "Normalizza un foglio": "Normalise a sheet",
+  "Un foglio Excel nel modello a 28 colonne. Le correzioni sicure sono già spuntate, le altre le decidi tu. Il foglio di partenza non si tocca: il risultato è un file nuovo.": "An Excel sheet in the 28-column model. The safe corrections are already ticked; you decide the others. The original sheet is never touched: the result is a new file.",
+  "File .xlsx. Non serve nessun archivio: il foglio si legge, si corregge e si salva.": "An .xlsx file. No archive is needed: the sheet is read, corrected and saved.",
+  "Normalizzo…": "Normalising…",
+  "Scarica file normalizzato": "Download normalized file",
+  "Salva il foglio con tutte le correzioni già applicate": "Save the sheet with all corrections already applied",
+  "Non entrano nel foglio corretto, restano solo nel foglio di partenza: ": "They are not in the corrected sheet, only in the original one: ",
+  "Righe che non entrano nel foglio corretto, con il motivo: il motivo sta nel suo foglio «Da correggere».": "Rows that do not make it into the corrected sheet, with the reason: the reason is in its «Da correggere» sheet.",
+  "Chiudere il foglio? Le decisioni prese finora andranno perse.": "Close the sheet? The decisions made so far will be lost.",
+  "Scegli prima il foglio": "Choose the sheet first",
+  "Niente da salvare: apri prima un foglio": "Nothing to save: open a sheet first",
+  "Il file non è un foglio Excel (.xlsx) leggibile: potrebbe essere danneggiato, di un altro formato o aperto in un altro programma.": "The file is not a readable Excel (.xlsx) sheet: it may be damaged, in another format or open in another program.",
+  "Il file non c'è più: scegli di nuovo il foglio.": "The file is gone: choose the sheet again.",
+  "Il foglio non ha righe con le colonne del modello: la prima riga deve essere l'intestazione.": "The sheet has no rows with the model's columns: the first row must be the header.",
+  "Il foglio di partenza non si sovrascrive: scegli un altro nome.": "The original sheet is never overwritten: choose another name."
+ },
+ "modelli": [
+  { "re": "^(\\d+) righe lette\\.$", "en": "$1 rows read." },
+  { "re": "^1 riga letta\\.$", "en": "1 row read." },
+  { "re": "^(\\d+) righe fuori$", "en": "$1 rows left out" },
+  { "re": "^1 riga fuori$", "en": "1 row left out" },
+  { "re": "^(\\d+) colonne fuori dal modello$", "en": "$1 columns outside the model" },
+  { "re": "^1 colonna fuori dal modello$", "en": "1 column outside the model" }
+ ]
+}

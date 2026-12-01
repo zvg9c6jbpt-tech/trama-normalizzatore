@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trama Normalizzatore</title>
+<link rel="stylesheet" href="condiviso/fonti.css">
+<link rel="stylesheet" href="condiviso/stile.css">
+<link rel="stylesheet" href="condiviso/contenuto-foglio.css">
+<link rel="stylesheet" href="condiviso/revisione.css">
+</head>
+<body>
+<aside class="dorso">
+  <div class="marca">Trama Normalizzatore</div>
+  <button type="button" id="inglese" class="lingua no-trad" aria-pressed="false" title="Interface language">English</button>
+</aside>
+<div id="messaggio" role="status" aria-live="polite"></div>
+<main>
+  <ol class="passi" aria-label="Passi della normalizzazione">
+    <li data-passo="1" class="attivo"><b>1</b> Foglio</li>
+    <li data-passo="2"><b>2</b> Revisione</li>
+    <li data-passo="3"><b>3</b> Salvato</li>
+  </ol>
+  <div class="pannello" id="p-foglio">
+    <h2>Normalizza un foglio</h2>
+    <p class="sotto">Un foglio Excel nel modello a 28 colonne. Le correzioni sicure sono già spuntate, le altre le decidi tu. Il foglio di partenza non si tocca: il risultato è un file nuovo.</p>
+    <div class="scelta">
+      <button id="scegli" type="button">Scegli il foglio</button>
+      <span class="sotto">File .xlsx. Non serve nessun archivio: il foglio si legge, si corregge e si salva.</span>
+    </div>
+  </div>
+  <div class="pannello" id="p-revisione" hidden></div>
+</main>
+<script src="condiviso/revisione-stato.js"></script>
+<script src="condiviso/revisione-lettura.js"></script>
+<script src="condiviso/revisione-gruppi.js"></script>
+<script src="condiviso/contenuto-foglio.js"></script>
+<script src="condiviso/revisione.js"></script>
+<script src="condiviso/traduci.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
